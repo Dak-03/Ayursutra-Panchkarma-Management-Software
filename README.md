@@ -1,0 +1,1 @@
+# Ayursutra-Panchkarma-Management-Software
